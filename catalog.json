@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "mintyb-music",
+      "name": "Mintyb Music Mod",
+      "description": "Play local files, YouTube playlists, or Windows app audio in R.E.P.O. and optionally share it through proximity voice.",
+      "side": "client",
+      "pluginNames": [
+        "MintybMusicMod.dll"
+      ],
+      "setup": "Press F7 in-game to open the player. Nearby listeners can hear your broadcast without installing the mod. For local files or YouTube, run Setup-MusicTools.ps1 from BepInEx\\plugins\\mintyb-music in the selected profile. App Audio uses the included capture helper.",
+      "packageName": "MintybMusicMod",
+      "version": "1.3.1",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/MintybMusicMod-1.3.1.zip",
+      "sha256": "3e67a2b17389df8e9627a5780c06c92238f0687199ddad5ffb78f3a1ed1dd9e1",
+      "notes": "- Keep the outgoing voice stream open while broadcasting with your own in-game mic muted. Muting still removes your microphone from the mix."
+    },
+    {
+      "id": "mintyb-item-scanner",
+      "name": "Mintyb Item Scanner",
+      "description": "Press F to highlight nearby valuables with the game's discovery effects. Range and shortcut are configurable.",
+      "side": "client",
+      "pluginNames": [
+        "MintybBetterItemScanner.dll"
+      ],
+      "packageName": "MintybBetterItemScanner",
+      "version": "0.1.3",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/MintybBetterItemScanner-0.1.3.zip",
+      "sha256": "9c0496aa76db2b4debae8744a7b0d3e60d3415df28d1e36083f7fb551621a34a",
+      "notes": "Built against installed v0.5.0 references; branded startup, original icon, reviewed controls and release packaging. See README for implemented behavior and untested limitations.\n\n# Changelog"
+    },
+    {
+      "id": "mintyb-quick-tumble",
+      "name": "Mintyb Quick Tumble",
+      "description": "Get back up with Spacebar while keeping normal tumbles, tumble wings, and knockdowns.",
+      "side": "client",
+      "pluginNames": [
+        "MintybQuickTumble.dll"
+      ],
+      "packageName": "Mintyb_Quick_Tumble",
+      "version": "0.1.1",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/Mintyb_Quick_Tumble-0.1.1.zip",
+      "sha256": "d57148dcd597cc4e49d61d337cc9343638382bfbd04f3c0bcb89db6359623dc6",
+      "notes": "Space recovery now polls on the plugin itself, independently of native controller input updates. It stays available through the loaded truck-departure/outro/results phases. A physical Space press bypasses scripted general input-disable flags and clears the local general input cooldown before using the same native owner recovery request. Q entry, knockdowns, upgrades and Space-only manual get-up are retained.\n\nActual chat typing and active interactive menus/text/rebinding/focus remain respected. Automatic Possessed/Send speech such as ouch lines and stale inactive UI no longer block recovery. New log entries record recovery requests, focus blocks and whether ragdoll remains after the request. Actual death, unavailable player and scene unload still prevent recovery.\n\nVersion 0.1.0 was gameplay-tested successfully by Mintyb on October 30. **0.1.1 gameplay verification pending**, especially whip knockdowns, staff effects and shop truck departure. Nine timing/API check groups pass; they do not establish runtime success.\n\n# Changelog"
+    },
+    {
+      "id": "mintyb-voice-memory",
+      "name": "Mintyb Voice Memory",
+      "description": "Remember each player's voice volume across lobbies and restarts using the sliders you already use.",
+      "side": "client",
+      "pluginNames": [
+        "MintybVoiceMemory.dll"
+      ],
+      "packageName": "MintybVoiceMemory",
+      "version": "0.1.0",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/MintybVoiceMemory-0.1.0.zip",
+      "sha256": "c33ac282fae5b3788dd951bf706c3d17e80cdd32dbafe97d1af3148e186331fb",
+      "notes": "- Save and restore local per-player voice levels by Steam ID.\n- Remember the latest display name for adjusted players.\n- Support both the native voice sliders and LateJoinPlus volume controls without requiring LateJoinPlus."
+    }
+  ]
+}
