@@ -2,24 +2,6 @@
   "schema": 1,
   "mods": [
     {
-      "id": "mintyb-music",
-      "name": "Mintyb Music Mod",
-      "description": "Play local files, YouTube playlists, or Windows app audio in R.E.P.O. and optionally share it through proximity voice.",
-      "side": "client",
-      "pluginNames": [
-        "MintybMusicMod.dll"
-      ],
-      "setup": "Press F7 in-game to open the player. Nearby listeners can hear your broadcast without installing the mod. For local files or YouTube, run Setup-MusicTools.ps1 from BepInEx\\plugins\\mintyb-music in the selected profile. App Audio uses the included capture helper.",
-      "packageName": "MintybMusicMod",
-      "version": "1.3.1",
-      "dependencies": [
-        "BepInEx-BepInExPack-5.4.2305"
-      ],
-      "archive": "packages/MintybMusicMod-1.3.1.zip",
-      "sha256": "3e67a2b17389df8e9627a5780c06c92238f0687199ddad5ffb78f3a1ed1dd9e1",
-      "notes": "- Keep the outgoing voice stream open while broadcasting with your own in-game mic muted. Muting still removes your microphone from the mix."
-    },
-    {
       "id": "mintyb-item-scanner",
       "name": "Mintyb Item Scanner",
       "description": "Press F to highlight nearby valuables with the game's discovery effects. Range and shortcut are configurable.",
