@@ -51,6 +51,24 @@
       "archive": "packages/MintybVoiceMemory-0.1.0.zip",
       "sha256": "c33ac282fae5b3788dd951bf706c3d17e80cdd32dbafe97d1af3148e186331fb",
       "notes": "- Save and restore local per-player voice levels by Steam ID.\n- Remember the latest display name for adjusted players.\n- Support both the native voice sliders and LateJoinPlus volume controls without requiring LateJoinPlus."
+    },
+    {
+      "id": "mintyb-shop-truck-notice",
+      "name": "Mintyb Shop Truck Notice",
+      "description": "See who started the truck at the shop. The popup stays visible for 15 seconds by default and works for hosts and guests.",
+      "side": "client",
+      "pluginNames": [
+        "MintybShopTruckNotice.dll"
+      ],
+      "setup": "No menu or hotkey. Only players with the mod see the notice; the host does not need it. Change DurationSeconds under [Display] in BepInEx\\config\\mintyb.repo.shoptrucknotice.cfg after the first launch.",
+      "packageName": "Mintyb_Shop_Truck_Notice",
+      "version": "0.1.2",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/Mintyb_Shop_Truck_Notice-0.1.2.zip",
+      "sha256": "17f14ada9e41505b8bf99b7ccba23bcb07233ae5af7df47c8b67e7161a376b96",
+      "notes": "- Default to a 15-second popup. Upgrade the old 8-second value once and keep other saved durations."
     }
   ]
 }
