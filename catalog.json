@@ -127,6 +127,26 @@
         }
       ],
       "iconSha256": "c3c110a28d7be7d7b85aafccbbf8c2d608bad0d769cda92d85a8861fbada0474"
+    },
+    {
+      "id": "mintyb-music",
+      "name": "Mintyb Music Mod",
+      "description": "Play local files, YouTube playlists, or Windows app audio in R.E.P.O. and optionally share it through proximity voice.",
+      "side": "client",
+      "pluginNames": [
+        "MintybMusicMod.dll"
+      ],
+      "setup": "F7 opens the player by default. Use Hotkey > Rebind to change it. For local files or YouTube, run Setup-MusicTools.ps1 from BepInEx\\plugins\\mintyb-music in the selected profile. App Audio uses the included capture helper.",
+      "packageName": "MintybMusicMod",
+      "version": "1.3.4",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/MintybMusicMod-1.3.4.zip",
+      "sha256": "2fef64338850469b80c342318853888531ed343ddfa9578dea913fe490ab6eaf",
+      "notes": "- Only warn about overlapping broadcast controls when an older Admin Menu still includes music.",
+      "manualDlls": [],
+      "iconSha256": "5d4184f6add38a022d75fe17392497be3a6588c7498343f9cd542a8e70963c15"
     }
   ]
 }
