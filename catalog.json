@@ -73,6 +73,60 @@
       "sha256": "17f14ada9e41505b8bf99b7ccba23bcb07233ae5af7df47c8b67e7161a376b96",
       "notes": "- Default to a 15-second popup. Upgrade the old 8-second value once and keep other saved durations.",
       "iconSha256": "dfac5622ed1f99a410cfe829b2254e50024d50438a377add7fcfda9ebf989967"
+    },
+    {
+      "id": "mintyb-21plus-tags",
+      "name": "Mintyb 21+ Tags",
+      "description": "Staff-only green 21+ name badges and chat commands. Works with Mintyb hosts and between verified moderators in LateJoinPlus-only lobbies.",
+      "side": "client",
+      "pluginNames": [
+        "Mintyb21Plus.dll"
+      ],
+      "setup": "Use /21+ Player Name to add a tag or /21- Player Name to remove it. Only hosts and authorized staff can see or change tags. You do not need this standalone mod if you already have the updated Mintyb Admin Menu.",
+      "packageName": "Mintyb_21Plus_Tags",
+      "version": "1.1.0",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/Mintyb_21Plus_Tags-1.1.0.zip",
+      "sha256": "d6f72979197c7975fc8f20b5b75ebaba2840c22957a7a5b5833a825a9c8f6a5f",
+      "notes": "- Limit tag visibility and tag data to the host and verified staff.\n- Share temporary tags between current LateJoinPlus moderators when the host does not run either Mintyb mod.\n- Share moderator permissions between chat commands and the Admin Menu's Players button.",
+      "manualDlls": [
+        {
+          "file": "Mintyb21Plus.dll",
+          "packageName": "Mintyb_21Plus_Tags",
+          "version": "1.1.0",
+          "sha256": "e6b888fd66abeffb95cff6941c02bcd364b2cab89a898a36db23175ba3ca30d5"
+        }
+      ],
+      "iconSha256": "4b43607beb3c768e7d71566a6e523d9337bc7cafcc587fcf030ba89279dbfe71"
+    },
+    {
+      "id": "mintyb-admin-menu",
+      "name": "Mintyb Admin Menu",
+      "description": "Public R.E.P.O. admin tools for moderation, spawning, player and run controls, lobby recovery, and staff-only 21+ tags.",
+      "side": "mixed",
+      "pluginNames": [
+        "MintybAdminMenu.Public.dll"
+      ],
+      "setup": "Press Insert to open the menu. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition of Mintyb Admin Menu in the same profile.",
+      "packageName": "MintybsAdminMenu",
+      "version": "0.4.31",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/MintybsAdminMenu-0.4.31.zip",
+      "sha256": "89a2704318aff623d6fe7dbae7783fb78b453b4268cfd7f46b18460d44682f44",
+      "notes": "- Give active moderators the 21+ button in Players and restrict tag visibility to staff.\n- Share session-only tags between verified LateJoinPlus moderators when the host does not run Mintyb.",
+      "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.31",
+          "sha256": "25e97c17f081c2dfe2360a19b643644c31fdecd477e7cac0400303617d2464ec"
+        }
+      ],
+      "iconSha256": "c3c110a28d7be7d7b85aafccbbf8c2d608bad0d769cda92d85a8861fbada0474"
     }
   ]
 }
