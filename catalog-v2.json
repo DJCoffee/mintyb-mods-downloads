@@ -212,14 +212,20 @@
       ],
       "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.32",
+      "version": "0.4.33",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.32.zip",
-      "sha256": "7e64ca3bca1e902ee801148950e73a788bb870f1045aad6dd19dd39d257c3282",
-      "notes": "- Rebind the Admin Menu opener in Hotkeys, or reset it to Insert.\n- Preserve deliberately selected F6 and F7 bindings instead of resetting them on startup.",
+      "archive": "packages/MintybsAdminMenu-0.4.33.zip",
+      "sha256": "045d8bdd1c41b38f27d2b30f16fd49ac47794fa3706fb6150f0223015aaa3912",
+      "notes": "- Notify the host and Mintyb staff when an admin removes items. The notice names the admin and reports the actual removal, including items taken from player slots or removed from the saved run.\n- Record successful removals in Admin History and Black Box. Nothing is announced when no item is removed.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.33",
+          "sha256": "6619cdf0c080ab193446e31ed799dd102798e234a878718b08f85aacfe76d26f"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
