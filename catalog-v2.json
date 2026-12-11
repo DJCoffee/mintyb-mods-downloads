@@ -75,19 +75,19 @@
       ],
       "setup": "Mintyb Mods installs SomeEmotesREPO 2.0.1 if needed. In a multiplayer lobby, hold F by default, scroll to the last page, and select Twerk. Friends need the mod to see it.",
       "packageName": "Mintyb_Twerk",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "dependencies": [
         "ImGogole-SomeEmotesREPO-2.0.1"
       ],
-      "archive": "packages/Mintyb_Twerk-0.1.2.zip",
-      "sha256": "f83210277dae59cf48cc3217c63575f591a89fbd69f0a775a91cad17f76bf1aa",
-      "notes": "- Fixed both arms folding into the Semibot's torso during Twerk.",
+      "archive": "packages/Mintyb_Twerk-0.1.3.zip",
+      "sha256": "57a0961e2f20b68d5464bad6c28703ac6f403dc96d2e245967a71e0e7d430a91",
+      "notes": "- Increased the hip bounce by adding a little more pelvic tilt and knee flex.",
       "manualDlls": [
         {
           "file": "MintybTwerk.dll",
           "packageName": "Mintyb_Twerk",
-          "version": "0.1.2",
-          "sha256": "b856ac33766e5f30dd192436902f2c45912ee70ac3753def7cc309efea9e1ba8"
+          "version": "0.1.3",
+          "sha256": "3ca8bc5249e7a14453a7f1334f4ddafff0261f1bb0af75c847a0783f9b2207fb"
         },
         {
           "file": "MintybTwerk.dll",
@@ -100,6 +100,12 @@
           "packageName": "Mintyb_Twerk",
           "version": "0.1.1",
           "sha256": "f6719c7e5e838915b78c6b8aae7e19e1fb54176edc38fc4c4e3bfc2f5b862bc1"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.2",
+          "sha256": "b856ac33766e5f30dd192436902f2c45912ee70ac3753def7cc309efea9e1ba8"
         }
       ],
       "iconSha256": "dd689375e59e7661900dcf228aa6e587247fc88389a788bb63ead553cf070cb6"
