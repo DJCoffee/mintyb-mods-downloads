@@ -73,21 +73,21 @@
       "pluginNames": [
         "MintybTwerk.dll"
       ],
-      "setup": "Mintyb Mods installs SomeEmotesREPO 2.0.1 if needed. In a multiplayer lobby, hold F by default, scroll to the last page, and select Twerk. Press X or move to stop any dance. Friends need the mod to see it.",
+      "setup": "Mintyb Mods installs SomeEmotesREPO 2.0.1 if needed. In a multiplayer lobby, hold F by default, scroll to the last page, and select Twerk. Press F11 or move to stop any dance. Friends need the mod to see it.",
       "packageName": "Mintyb_Twerk",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "dependencies": [
         "ImGogole-SomeEmotesREPO-2.0.1"
       ],
-      "archive": "packages/Mintyb_Twerk-0.1.4.zip",
-      "sha256": "7fcbef752b0cf1473c3b167fe4385a3abaaa1438f17ac04698b7bcf1e51acb02",
-      "notes": "- Restored movement, jump, and grab cancellation for every SomeEmotesREPO dance.\n- Added a dedicated stop key. Defaults to X.",
+      "archive": "packages/Mintyb_Twerk-0.1.5.zip",
+      "sha256": "3b68ae26508a3bc46ed58efdd8150032c83f6e118e8f6219801d190e4b0d514b",
+      "notes": "- Changed the default emote stop shortcut to F11. Custom stop shortcuts carry over.",
       "manualDlls": [
         {
           "file": "MintybTwerk.dll",
           "packageName": "Mintyb_Twerk",
-          "version": "0.1.4",
-          "sha256": "2ed814915c64c3447424ebc2fd9288bf494271ff464b7b1c32a511afd3ed6aa5"
+          "version": "0.1.5",
+          "sha256": "e02d2d0ff94eb9fa4a0f1f80dd246788f07227fa1239a3dda237152cb2841c0a"
         },
         {
           "file": "MintybTwerk.dll",
@@ -112,6 +112,12 @@
           "packageName": "Mintyb_Twerk",
           "version": "0.1.3",
           "sha256": "3ca8bc5249e7a14453a7f1334f4ddafff0261f1bb0af75c847a0783f9b2207fb"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.4",
+          "sha256": "2ed814915c64c3447424ebc2fd9288bf494271ff464b7b1c32a511afd3ed6aa5"
         }
       ],
       "iconSha256": "dd689375e59e7661900dcf228aa6e587247fc88389a788bb63ead553cf070cb6"
