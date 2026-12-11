@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "mintyb-item-scanner",
+      "name": "Mintyb Item Scanner",
+      "description": "Press F to highlight nearby valuables with the game's discovery effects. Range and shortcut are configurable.",
+      "side": "client",
+      "pluginNames": [
+        "MintybBetterItemScanner.dll"
+      ],
+      "packageName": "MintybBetterItemScanner",
+      "version": "0.1.3",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/MintybBetterItemScanner-0.1.3.zip",
+      "sha256": "9c0496aa76db2b4debae8744a7b0d3e60d3415df28d1e36083f7fb551621a34a",
+      "notes": "Built against installed v0.5.0 references; branded startup, original icon, reviewed controls and release packaging. See README for implemented behavior and untested limitations.\n\n# Changelog",
+      "manualDlls": [
+        {
+          "file": "MintybBetterItemScanner.dll",
+          "packageName": "MintybBetterItemScanner",
+          "version": "0.1.3",
+          "sha256": "3e8b73cf7a05b6745f711886dcfd100c4ab8fc6be319a959b28377b37dd1783c"
+        }
+      ],
+      "iconSha256": "ec39fbec509748942cd87268eb926194352e82cad1b42ccf9e66a623b6881bfe"
+    },
+    {
+      "id": "mintyb-quick-tumble",
+      "name": "Mintyb Tumble Recover",
+      "description": "Get back up with Spacebar while keeping normal tumbles, tumble wings, and knockdowns.",
+      "side": "client",
+      "pluginNames": [
+        "MintybQuickTumble.dll"
+      ],
+      "packageName": "Mintyb_Tumble_Recover",
+      "version": "0.1.2",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/Mintyb_Tumble_Recover-0.1.2.zip",
+      "sha256": "70ccf7a11abc21eb9b5a8a43f6e9e6c6ca9ae26e8696ee1387fba1def3d6e371",
+      "notes": "- Rename Mintyb Quick Tumble to Mintyb Tumble Recover.\n- Keep the existing plugin ID, config, and Spacebar recovery behavior.",
+      "manualDlls": [
+        {
+          "file": "MintybQuickTumble.dll",
+          "packageName": "Mintyb_Tumble_Recover",
+          "version": "0.1.2",
+          "sha256": "568fa3fc529e28a3dc90d26634501a9f1eaa1073ff0d305299ea2209caf01c8b"
+        },
+        {
+          "file": "MintybQuickTumble.dll",
+          "packageName": "Mintyb_Quick_Tumble",
+          "version": "0.1.0",
+          "sha256": "9cdf383d53772aea5619cf74ccb3a22c60d56746027690d9840d4ce630138a74"
+        },
+        {
+          "file": "MintybQuickTumble.dll",
+          "packageName": "Mintyb_Quick_Tumble",
+          "version": "0.1.1",
+          "sha256": "8d577ca96cd18a7ad670232847cbee22e2cfad81611b445e2572ba62e95eb819"
+        }
+      ],
+      "iconSha256": "861023ce0501e7688f16a02100c3b358a457e92bc7c75aca37b1eac77a259dd5"
+    },
+    {
+      "id": "mintyb-twerk",
+      "name": "Mintyb Twerk",
+      "description": "Add a looping Twerk dance to the SomeEmotesREPO wheel.",
+      "side": "client",
+      "pluginNames": [
+        "MintybTwerk.dll"
+      ],
+      "setup": "Mintyb Mods installs SomeEmotesREPO 2.0.1 if needed. In a multiplayer lobby, hold F by default, scroll to the last page, and select Twerk. Friends need the mod to see it.",
+      "packageName": "Mintyb_Twerk",
+      "version": "0.1.1",
+      "dependencies": [
+        "ImGogole-SomeEmotesREPO-2.0.1"
+      ],
+      "archive": "packages/Mintyb_Twerk-0.1.1.zip",
+      "sha256": "c3b6fde81091e522e91b8c8e4d029d6427718f492734152cfecf551d4b531cf9",
+      "notes": "- Deepened the upper-body bend and extended both arms outward for the dance.",
+      "manualDlls": [
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.1",
+          "sha256": "f6719c7e5e838915b78c6b8aae7e19e1fb54176edc38fc4c4e3bfc2f5b862bc1"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.0",
+          "sha256": "0f3ca8bc2ffabfb97d73f6af7b0fab7a04ac8e0a6fb03c7dc4ecd1d5e6c94edd"
+        }
+      ],
+      "iconSha256": "dd689375e59e7661900dcf228aa6e587247fc88389a788bb63ead553cf070cb6"
+    },
+    {
+      "id": "mintyb-voice-memory",
+      "name": "Mintyb Voice Memory",
+      "description": "Remember each player's voice volume across lobbies and restarts using the sliders you already use.",
+      "side": "client",
+      "pluginNames": [
+        "MintybVoiceMemory.dll"
+      ],
+      "packageName": "MintybVoiceMemory",
+      "version": "0.1.0",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/MintybVoiceMemory-0.1.0.zip",
+      "sha256": "c33ac282fae5b3788dd951bf706c3d17e80cdd32dbafe97d1af3148e186331fb",
+      "notes": "- Save and restore local per-player voice levels by Steam ID.\n- Remember the latest display name for adjusted players.\n- Support both the native voice sliders and LateJoinPlus volume controls without requiring LateJoinPlus.",
+      "manualDlls": [
+        {
+          "file": "MintybVoiceMemory.dll",
+          "packageName": "MintybVoiceMemory",
+          "version": "0.1.0",
+          "sha256": "d225c06f30fd06babd06bbc69caa765b281536d226a37fd2b690ff2bbf8bc969"
+        }
+      ],
+      "iconSha256": "18346436a70c3032abc8a80ce73fb2326a69d0c7fe1c5cf6bbe74afdf15bebd6"
+    },
+    {
+      "id": "mintyb-shop-truck-notice",
+      "name": "Mintyb Shop Truck Notice",
+      "description": "See who started the truck at the shop. The popup stays visible for 15 seconds by default and works for hosts and guests.",
+      "side": "client",
+      "pluginNames": [
+        "MintybShopTruckNotice.dll"
+      ],
+      "setup": "No menu or hotkey. Only players with the mod see the notice; the host does not need it. Change DurationSeconds under [Display] in BepInEx\\config\\mintyb.repo.shoptrucknotice.cfg after the first launch.",
+      "packageName": "Mintyb_Shop_Truck_Notice",
+      "version": "0.1.2",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "archive": "packages/Mintyb_Shop_Truck_Notice-0.1.2.zip",
+      "sha256": "17f14ada9e41505b8bf99b7ccba23bcb07233ae5af7df47c8b67e7161a376b96",
+      "notes": "- Default to a 15-second popup. Upgrade the old 8-second value once and keep other saved durations.",
+      "manualDlls": [
+        {
+          "file": "MintybShopTruckNotice.dll",
+          "packageName": "Mintyb_Shop_Truck_Notice",
+          "version": "0.1.2",
+          "sha256": "10c999b565ed7ac9d93775724ec896af4940f7d2d5b3ff3b54d2a5858e5a181e"
+        }
+      ],
+      "iconSha256": "dfac5622ed1f99a410cfe829b2254e50024d50438a377add7fcfda9ebf989967"
+    }
+  ]
+}
