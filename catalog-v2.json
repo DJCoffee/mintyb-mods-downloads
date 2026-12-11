@@ -198,16 +198,22 @@
       "pluginNames": [
         "MintybAdminMenu.Public.dll"
       ],
-      "setup": "Press Insert to open the menu. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition of Mintyb Admin Menu in the same profile.",
+      "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.31",
+      "version": "0.4.32",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.31.zip",
-      "sha256": "89a2704318aff623d6fe7dbae7783fb78b453b4268cfd7f46b18460d44682f44",
-      "notes": "- Give active moderators the 21+ button in Players and restrict tag visibility to staff.\n- Share session-only tags between verified LateJoinPlus moderators when the host does not run Mintyb.",
+      "archive": "packages/MintybsAdminMenu-0.4.32.zip",
+      "sha256": "7e64ca3bca1e902ee801148950e73a788bb870f1045aad6dd19dd39d257c3282",
+      "notes": "- Rebind the Admin Menu opener in Hotkeys, or reset it to Insert.\n- Preserve deliberately selected F6 and F7 bindings instead of resetting them on startup.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.32",
+          "sha256": "da2baaf32877a60a25c06fab2b215015f7297f5bdfd8d79ab43e5df43042b8de"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
