@@ -84,14 +84,20 @@
       ],
       "setup": "Use /21+ Player Name to add a tag or /21- Player Name to remove it. Only hosts and authorized staff can see or change tags. You do not need this standalone mod if you already have the updated Mintyb Admin Menu.",
       "packageName": "Mintyb_21Plus_Tags",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/Mintyb_21Plus_Tags-1.1.0.zip",
-      "sha256": "d6f72979197c7975fc8f20b5b75ebaba2840c22957a7a5b5833a825a9c8f6a5f",
-      "notes": "- Limit tag visibility and tag data to the host and verified staff.\n- Share temporary tags between current LateJoinPlus moderators when the host does not run either Mintyb mod.\n- Share moderator permissions between chat commands and the Admin Menu's Players button.",
+      "archive": "packages/Mintyb_21Plus_Tags-1.1.1.zip",
+      "sha256": "82ec9755c519e6ef9ef289dc0588c07cecbca6811cd532893357cf46e6e62d85",
+      "notes": "- Render the green 21+ label in a stable panel that follows native nameplate visibility.\n- Position 21+ above the Music Mod's MM Dev badge when both are visible.\n- Keep tag permissions, the save file, and the lobby protocol unchanged.",
       "manualDlls": [
+        {
+          "file": "Mintyb21Plus.dll",
+          "packageName": "Mintyb_21Plus_Tags",
+          "version": "1.1.1",
+          "sha256": "6a557df3a864ff7d5b98350b871b6d7804b04a243c33417fb235c4705a9d723c"
+        },
         {
           "file": "Mintyb21Plus.dll",
           "packageName": "Mintyb_21Plus_Tags",
@@ -111,14 +117,20 @@
       ],
       "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.33",
+      "version": "0.4.34",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.33.zip",
-      "sha256": "045d8bdd1c41b38f27d2b30f16fd49ac47794fa3706fb6150f0223015aaa3912",
-      "notes": "- Notify the host and Mintyb staff when an admin removes items. The notice names the admin and reports the actual removal, including items taken from player slots or removed from the saved run.\n- Record successful removals in Admin History and Black Box. Nothing is announced when no item is removed.",
+      "archive": "packages/MintybsAdminMenu-0.4.34.zip",
+      "sha256": "2e0efb0fa5af1c9891221bc7b4848380f100d9a5bc8fbf837636232bb07a2df5",
+      "notes": "- Render the green overhead 21+ badge in a stable panel and stack it above the Music Mod badge when both are visible.\n- Tag permissions and saved tags are unchanged.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.34",
+          "sha256": "a4686594a8b6dd1cb44e9603bc180e5dc7e683651faacc34c15a46f36c5a173f"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
