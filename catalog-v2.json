@@ -224,14 +224,20 @@
       ],
       "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.36",
+      "version": "0.4.37",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.36.zip",
-      "sha256": "703de23697021cdc068db1e67a2c67b8b98ae3e6e949b26263c614af6562a023",
-      "notes": "- Color-code staff notices for moderation, health, teleports, spawn and removal, upgrades, map and run changes, and player and world controls.\n- Notify staff of verified previously kicked players who rejoin and banned join attempts the host observes. A kick still allows rejoining; unbans take effect immediately.\n- Include the acting staff member in the popup, console, and admin history. Personal interface settings do not generate shared notices.",
+      "archive": "packages/MintybsAdminMenu-0.4.37.zip",
+      "sha256": "2d2edc7a95c413e9fdcbf8e6a8bbaf9f06ca59f7729250b0d77a7af4080a8d22",
+      "notes": "- Stop reporting God Mode and No-Clip toggles in staff popups and Admin History. Local indicators and all other notification categories remain unchanged.\n- Ignore those toggle reports from v0.4.36 clients and hide those notices from v0.4.36 hosts.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.37",
+          "sha256": "b02ecc34f0b024b1b0cfa7aa0768f3602559185ab74971595721b83d5f5d2fa6"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
