@@ -128,14 +128,20 @@
       ],
       "setup": "Use /21+ Player Name to add a tag or /21- Player Name to remove it. Only hosts and authorized staff can see or change tags. You do not need this standalone mod if you already have the updated Mintyb Admin Menu.",
       "packageName": "Mintyb_21Plus_Tags",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/Mintyb_21Plus_Tags-1.1.0.zip",
-      "sha256": "d6f72979197c7975fc8f20b5b75ebaba2840c22957a7a5b5833a825a9c8f6a5f",
-      "notes": "- Limit tag visibility and tag data to the host and verified staff.\n- Share temporary tags between current LateJoinPlus moderators when the host does not run either Mintyb mod.\n- Share moderator permissions between chat commands and the Admin Menu's Players button.",
+      "archive": "packages/Mintyb_21Plus_Tags-1.1.1.zip",
+      "sha256": "82ec9755c519e6ef9ef289dc0588c07cecbca6811cd532893357cf46e6e62d85",
+      "notes": "- Render the green 21+ label in a stable panel that follows native nameplate visibility.\n- Position 21+ above the Music Mod's MM Dev badge when both are visible.\n- Keep tag permissions, the save file, and the lobby protocol unchanged.",
       "manualDlls": [
+        {
+          "file": "Mintyb21Plus.dll",
+          "packageName": "Mintyb_21Plus_Tags",
+          "version": "1.1.1",
+          "sha256": "6a557df3a864ff7d5b98350b871b6d7804b04a243c33417fb235c4705a9d723c"
+        },
         {
           "file": "Mintyb21Plus.dll",
           "packageName": "Mintyb_21Plus_Tags",
