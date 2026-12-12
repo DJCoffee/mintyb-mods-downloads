@@ -185,14 +185,20 @@
       ],
       "setup": "Use /21+ Player Name to add a tag or /21- Player Name to remove it. Only hosts and authorized staff can see or change tags. You do not need this standalone mod if you already have the updated Mintyb Admin Menu.",
       "packageName": "Mintyb_21Plus_Tags",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/Mintyb_21Plus_Tags-1.1.1.zip",
-      "sha256": "82ec9755c519e6ef9ef289dc0588c07cecbca6811cd532893357cf46e6e62d85",
-      "notes": "- Render the green 21+ label in a stable panel that follows native nameplate visibility.\n- Position 21+ above the Music Mod's MM Dev badge when both are visible.\n- Keep tag permissions, the save file, and the lobby protocol unchanged.",
+      "archive": "packages/Mintyb_21Plus_Tags-1.1.2.zip",
+      "sha256": "8e17f11528939f3c54ac51890db476d8407d8e3747b007661202d71e2c3d5cce",
+      "notes": "- Show a compact green 21+ badge to the right of the native name, using the same rounded style as MM Dev. Smooth brief visibility dips and keep the last valid glyph position during redraws.",
       "manualDlls": [
+        {
+          "file": "Mintyb21Plus.dll",
+          "packageName": "Mintyb_21Plus_Tags",
+          "version": "1.1.2",
+          "sha256": "e22988eabb0bb2271e77f65331f3cae1e699035db5e97437541d1ea25b4c8c03"
+        },
         {
           "file": "Mintyb21Plus.dll",
           "packageName": "Mintyb_21Plus_Tags",
@@ -218,14 +224,20 @@
       ],
       "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.34",
+      "version": "0.4.35",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.34.zip",
-      "sha256": "2e0efb0fa5af1c9891221bc7b4848380f100d9a5bc8fbf837636232bb07a2df5",
-      "notes": "- Render the green overhead 21+ badge in a stable panel and stack it above the Music Mod badge when both are visible.\n- Tag permissions and saved tags are unchanged.",
+      "archive": "packages/MintybsAdminMenu-0.4.35.zip",
+      "sha256": "08f41c31c937f98b112de4dc7fdaa64b4dc857ce415cf5b697fc943cfd8d5c60",
+      "notes": "- Show a compact green 21+ badge to the right of the player name, styled like MM Dev, and smooth brief nameplate visibility dips.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.35",
+          "sha256": "c762138505c0a739fb650805799bccd225c6089bf3b9af457de769b9efc88809"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
@@ -263,13 +275,13 @@
       ],
       "setup": "F7 opens the player by default. Use Hotkey > Rebind to change it. For local files or YouTube, run Setup-MusicTools.ps1 from BepInEx\\plugins\\mintyb-music in the selected profile. App Audio uses the included capture helper.",
       "packageName": "MintybMusicMod",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybMusicMod-1.3.4.zip",
-      "sha256": "2fef64338850469b80c342318853888531ed343ddfa9578dea913fe490ab6eaf",
-      "notes": "- Only warn about overlapping broadcast controls when an older Admin Menu still includes music.",
+      "archive": "packages/MintybMusicMod-1.3.5.zip",
+      "sha256": "3a45c6c9e469af266777422e22a3eca599abc05496e24c69351b1dcd9d232d6c",
+      "notes": "- Show the rounded mint MM Dev badge to the left of the native name. Smooth brief visibility dips and keep one badge per nameplate through redraws.",
       "manualDlls": [],
       "iconSha256": "5d4184f6add38a022d75fe17392497be3a6588c7498343f9cd542a8e70963c15"
     }
