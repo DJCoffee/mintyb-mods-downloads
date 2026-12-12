@@ -224,14 +224,20 @@
       ],
       "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.35",
+      "version": "0.4.36",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.35.zip",
-      "sha256": "08f41c31c937f98b112de4dc7fdaa64b4dc857ce415cf5b697fc943cfd8d5c60",
-      "notes": "- Show a compact green 21+ badge to the right of the player name, styled like MM Dev, and smooth brief nameplate visibility dips.",
+      "archive": "packages/MintybsAdminMenu-0.4.36.zip",
+      "sha256": "703de23697021cdc068db1e67a2c67b8b98ae3e6e949b26263c614af6562a023",
+      "notes": "- Color-code staff notices for moderation, health, teleports, spawn and removal, upgrades, map and run changes, and player and world controls.\n- Notify staff of verified previously kicked players who rejoin and banned join attempts the host observes. A kick still allows rejoining; unbans take effect immediately.\n- Include the acting staff member in the popup, console, and admin history. Personal interface settings do not generate shared notices.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.36",
+          "sha256": "f0292dc7e05adf1c398af0948d462a49fea2e24237c263daa22a3904f1fe9ad7"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
