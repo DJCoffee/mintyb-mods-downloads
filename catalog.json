@@ -123,14 +123,26 @@
       ],
       "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.37",
+      "version": "0.4.39",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.37.zip",
-      "sha256": "2d2edc7a95c413e9fdcbf8e6a8bbaf9f06ca59f7729250b0d77a7af4080a8d22",
-      "notes": "- Stop reporting God Mode and No-Clip toggles in staff popups and Admin History. Local indicators and all other notification categories remain unchanged.\n- Ignore those toggle reports from v0.4.36 clients and hide those notices from v0.4.36 hosts.",
+      "archive": "packages/MintybsAdminMenu-0.4.39.zip",
+      "sha256": "169e5da413d6712475fa36b3b4f3371ef3ff2dabd8761cad2a69c3b0809b59f0",
+      "notes": "- Apply upgrade edits on the host using the game's regular upgrade methods, including Sprint Speed. Sync the confirmed change and exact stat to peers without applying it twice on the host.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.39",
+          "sha256": "0a12749eb58ebd3de8ef341a0e8f02bbabf3e188d4642ef5278315c534572c71"
+        },
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.38",
+          "sha256": "db1c8c845144d00dc3aa39dc0dec465badfdd4d9e8c10d4d32f9a83df28c27e8"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
