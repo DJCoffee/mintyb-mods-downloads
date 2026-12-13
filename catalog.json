@@ -123,14 +123,20 @@
       ],
       "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.42",
+      "version": "0.4.43",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.42.zip",
-      "sha256": "38436d8f27e5be92feef856f4f724f0ac1995f5379c6d283801205b0faa8aedc",
-      "notes": "- The lobby owner can paste a Steam ID in Admin > Banned List and confirm a persistent Mintyb ban, even if the player is offline. This does not write to LateJoinPlus.",
+      "archive": "packages/MintybsAdminMenu-0.4.43.zip",
+      "sha256": "79fe0880d47cf5cf27a261ebbadba2597a82989fed00b85422ebcbc099554d56",
+      "notes": "- Granted Mintyb admins can submit Steam ID bans to an updated lobby owner. Bans are attributed to the acting admin and stored only on the host's Mintyb list.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.43",
+          "sha256": "d16ab4d37f81b1226e6d941d6fc08ac077f9edfffb6aadf0546b6ea5b141afc4"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
