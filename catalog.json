@@ -123,14 +123,20 @@
       ],
       "setup": "Insert or Page Up opens the menu by default. Rebind it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.45",
+      "version": "0.4.46",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.45.zip",
-      "sha256": "6db6c45947c1d01b800937d52a594ba8f7018c1324cf89ea21cebe3e58bff17c",
-      "notes": "- In the public build, Page Up also opens and closes the menu when its shortcut is still set to Insert and Page Up is not bound to another Admin Menu action.",
+      "archive": "packages/MintybsAdminMenu-0.4.46.zip",
+      "sha256": "165afa1c60d91f2bb318551f3c88d8829fa6af9ef93c6fcd3334f05e39de3c2b",
+      "notes": "- The host can revoke saved Mintyb admin grants under Admin > Moderators, even if the moderator is offline. An online moderator loses Mintyb access immediately, and the removal is recorded in Admin History.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.46",
+          "sha256": "e4b01d9d77f9b28d60c05c48e14e45b8da8a455a3eb2abaa0cb537b7659eca63"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
