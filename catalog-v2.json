@@ -222,16 +222,22 @@
       "pluginNames": [
         "MintybAdminMenu.Public.dll"
       ],
-      "setup": "Insert opens the menu by default. Change it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
+      "setup": "Insert or Page Up opens the menu by default. Rebind it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.43",
+      "version": "0.4.45",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.43.zip",
-      "sha256": "79fe0880d47cf5cf27a261ebbadba2597a82989fed00b85422ebcbc099554d56",
-      "notes": "- Granted Mintyb admins can submit Steam ID bans to an updated lobby owner. Bans are attributed to the acting admin and stored only on the host's Mintyb list.",
+      "archive": "packages/MintybsAdminMenu-0.4.45.zip",
+      "sha256": "6db6c45947c1d01b800937d52a594ba8f7018c1324cf89ea21cebe3e58bff17c",
+      "notes": "- In the public build, Page Up also opens and closes the menu when its shortcut is still set to Insert and Page Up is not bound to another Admin Menu action.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.45",
+          "sha256": "f277837c4a334636fa9b108fea9979efa31e37c9163d7db137f52d9f7fdbd1a8"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
