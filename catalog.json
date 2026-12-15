@@ -121,16 +121,22 @@
       "pluginNames": [
         "MintybAdminMenu.Public.dll"
       ],
-      "setup": "Insert or Page Up opens the menu by default. Rebind it under Hotkeys > Menu Shortcut. Hosts can grant admin access in Players. This public build does not include Spectate or Free Cam. Do not install it alongside another edition in the same profile.",
+      "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.46",
+      "version": "0.4.53",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.46.zip",
-      "sha256": "165afa1c60d91f2bb318551f3c88d8829fa6af9ef93c6fcd3334f05e39de3c2b",
-      "notes": "- The host can revoke saved Mintyb admin grants under Admin > Moderators, even if the moderator is offline. An online moderator loses Mintyb access immediately, and the removal is recorded in Admin History.",
+      "archive": "packages/MintybsAdminMenu-0.4.53.zip",
+      "sha256": "c10836f1d5ac191f34b7f94e0adbca44f0fb1fd741c0cb55a0dcf0ec30f585cd",
+      "notes": "- Host and Mintyb admins can grant player powers. Admins can set Anti-Tumble on themselves. Guests can't apply powers. This update also includes the MintyB+ Escape menu extension and list layout fixes.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.53",
+          "sha256": "375065f4984f8be8197751d3400dc48dd4f6573b9d7cfe311fdc60efbb09c324"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
