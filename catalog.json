@@ -123,14 +123,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.70",
+      "version": "0.4.71",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.70.zip",
-      "sha256": "6d10491daabfec97d01f7ffb4ec413f23d4796fae1a55689be73c6ac05f22548",
-      "notes": "- MF+ LateJoin HUD: host prop-loading phases, confirmed player blockers, and clearer lobby notices. Search Banned List and History by name or Steam ID. Updated host recommended. Standalone late join is experimental and off by default.",
+      "archive": "packages/MintybsAdminMenu-0.4.71.zip",
+      "sha256": "0a1cde1ad457ce15d641c584fd09c66c1189f8889b1d30d2582a0547904f9bc2",
+      "notes": "- Name-color saves no longer send a false failure notice when the host is updated. Toggle the local LateJoinPlus lobby info and join/leave notices separately. The MF+ LateJoin tag is blue in the server list for updated viewers.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.71",
+          "sha256": "cd735ca59104a9868a6c255726d68c4ba7a18070986bb090ed78806a8d43ac52"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
