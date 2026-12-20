@@ -129,14 +129,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.80",
+      "version": "0.4.81",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.80.zip",
-      "sha256": "8b9aa8d40ac6a614a2f330f2dbb8a5f20186b9a22172df94bee3b09eaa6c4742",
-      "notes": "- Updated Admin Menu wording and grouped the World controls.\n- Includes the latest lobby controls, moderation history, shop-truck notice, and loading roster updates.\n- The Neon theme applies to the Admin Menu, loading roster, notifications, and 21+ badges.",
+      "archive": "packages/MintybsAdminMenu-0.4.81.zip",
+      "sha256": "726b2eca94198cc7e9de8590485eebe1de52c45283cc0912cb0f76dc4042a9e0",
+      "notes": "- Fixed player names in the roster, search, and action labels.\n- If a name is still loading, the menu shows the player's number.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.81",
+          "sha256": "48d3f877d928d0c152ce34337fb4b4a7621852f90c64240cafc323363ee2c5fe"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
