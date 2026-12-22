@@ -129,14 +129,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.81",
+      "version": "0.4.82",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.81.zip",
-      "sha256": "726b2eca94198cc7e9de8590485eebe1de52c45283cc0912cb0f76dc4042a9e0",
-      "notes": "- Fixed player names in the roster, search, and action labels.\n- If a name is still loading, the menu shows the player's number.",
+      "archive": "packages/MintybsAdminMenu-0.4.82.zip",
+      "sha256": "947d361185b265c66b7ff1d127dfca0edf0507817c407e2a6684b2ad69340005",
+      "notes": "- Search the full banned list by player name, Steam ID, or banning admin from Insert > Admin > Banned List.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.82",
+          "sha256": "79756f28ed385eb48083f2093bed4b2e1868a59b1ae3a02e8cbdd0bea61f3688"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
