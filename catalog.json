@@ -129,14 +129,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.83",
+      "version": "0.4.85",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.83.zip",
-      "sha256": "27c4753007cfae187ea9c0d8b16e497a47ef3333c9c80743bf7b4b682901f39a",
-      "notes": "- On updated public hosts, only the host can kick or ban a granted Mintyb admin, including an offline ban by Steam ID.",
+      "archive": "packages/MintybsAdminMenu-0.4.85.zip",
+      "sha256": "777d60d12460294d1b9ccbbc681523233c526b79f2852a9b99af0a349275fbe2",
+      "notes": "- Set All and Set Lobby skip Sprint Speed.\n- Safer item spawning and a Send to Player action.\n- Search Admin History, view MF+ roles and name colors in Escape, and see lobby info and moderation notices while loading.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.85",
+          "sha256": "0e265fd4533023ebe1f799f735a4842cdb3341aaa41e6ff6869a8e7da2dd77ff"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
