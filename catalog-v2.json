@@ -173,14 +173,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.85",
+      "version": "0.4.94",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.85.zip",
-      "sha256": "777d60d12460294d1b9ccbbc681523233c526b79f2852a9b99af0a349275fbe2",
-      "notes": "- Set All and Set Lobby skip Sprint Speed.\n- Safer item spawning and a Send to Player action.\n- Search Admin History, view MF+ roles and name colors in Escape, and see lobby info and moderation notices while loading.",
+      "archive": "packages/MintybsAdminMenu-0.4.94.zip",
+      "sha256": "5351dd2780e1bc48f54af469c11a5ab6334ecbaee524c02cb6ba21fab0063ae6",
+      "notes": "- Experimental host-only late join now covers shops, extraction processing and the time after final payout. Guests wait to spawn until transactions settle.\n- Sync valuable prices, shop prices, checkout totals, doors and dormant enemies for late arrivals. Existing players keep their positions.\n- Host: enable the trial under Insert > Lobby before starting a fresh run. No guest mod required.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.94",
+          "sha256": "5e1de22a99acff518f4067c051c9f64fad32c9c73e1042404a662106fad0e2e1"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
