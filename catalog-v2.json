@@ -173,14 +173,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.100",
+      "version": "0.4.104",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.100.zip",
-      "sha256": "a436a270cf974a5437990cc2b9562d53356f902b12d734e809da5ada6cde57f0",
-      "notes": "- Experimental late join: limit admission holds to 60 seconds without kicking players. Pause sync timers during checkout and extraction.\n- Improve truck readiness, roster respawn protection, shop loading and Steam lobby membership.\n- Update the host and start a fresh lobby. Shop joins and Steam visibility still need live testing.",
+      "archive": "packages/MintybsAdminMenu-0.4.104.zip",
+      "sha256": "184cc29ddfa5ae397062dd6796d4226517c0b854e0cb6e85d63c616b4a1c3101",
+      "notes": "- LateJoin: wait for each guest's head and tumble setup before spawning. Guard collision and controller startup and refresh dormant enemies.\n- Shop checkout and overlapping join safeguards, optional spawn near host, and truck recovery for stranded players and heads.\n- Experimental: update the host and start a fresh lobby. Live testing still needed.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.104",
+          "sha256": "240761da08cafd63af8049babbaa50da6fff79beb50eb4f0e04770323e55b993"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
