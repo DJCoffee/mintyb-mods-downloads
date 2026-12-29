@@ -129,14 +129,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.105",
+      "version": "0.4.106",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.105.zip",
-      "sha256": "8032d066cb5d3170c17ad37faaf503674aa13733238ff58185e613d9e7b544dd",
-      "notes": "- Loading roster stays visible throughout multiplayer loading when enabled. No Close button or menu shortcut dismissal.\n- On by default for new configurations. Existing users: check Escape > MF+ LateJoin > Settings > MF+ LateJoin HUD.",
+      "archive": "packages/MintybsAdminMenu-0.4.106.zip",
+      "sha256": "65d35b040e75a9657bc6ffa8baf1ca34ac793a496377c94b1c91779362c83d99",
+      "notes": "- Improved mouse capture after closing MF+.\n- LateJoin now defaults to on for public and private Steam hosts. Opt out under Insert > Lobby > Disable LateJoin. Disable other late-join mods before hosting with MF+.\n- Create Server remembers your last public lobby name across restarts.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.106",
+          "sha256": "0da9b505ddb350dacdd6651bff916d3a2e92ccd2802ae5a7b1e943dea6c9f24d"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
