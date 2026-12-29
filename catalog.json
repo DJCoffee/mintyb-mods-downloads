@@ -129,14 +129,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.104",
+      "version": "0.4.105",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.104.zip",
-      "sha256": "184cc29ddfa5ae397062dd6796d4226517c0b854e0cb6e85d63c616b4a1c3101",
-      "notes": "- LateJoin: wait for each guest's head and tumble setup before spawning. Guard collision and controller startup and refresh dormant enemies.\n- Shop checkout and overlapping join safeguards, optional spawn near host, and truck recovery for stranded players and heads.\n- Experimental: update the host and start a fresh lobby. Live testing still needed.",
+      "archive": "packages/MintybsAdminMenu-0.4.105.zip",
+      "sha256": "8032d066cb5d3170c17ad37faaf503674aa13733238ff58185e613d9e7b544dd",
+      "notes": "- Loading roster stays visible throughout multiplayer loading when enabled. No Close button or menu shortcut dismissal.\n- On by default for new configurations. Existing users: check Escape > MF+ LateJoin > Settings > MF+ LateJoin HUD.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.105",
+          "sha256": "2969cc97ca19eb342b9ff75c2e8bcc1a94f00e1c0d35e498a528775f95f9d140"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
