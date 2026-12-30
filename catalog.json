@@ -121,7 +121,7 @@
     },
     {
       "id": "mintyb-admin-menu",
-      "name": "Mintyb Admin Menu",
+      "name": "MF+ LateJoin",
       "description": "Public R.E.P.O. admin tools for moderation, spawning, player and run controls, lobby recovery, and staff-only 21+ tags.",
       "side": "mixed",
       "pluginNames": [
