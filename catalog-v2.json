@@ -230,14 +230,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.107",
+      "version": "0.4.110",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.107.zip",
-      "sha256": "4a929b23d281637ca27f9fc826937259a79f636420ef748a8356fe708762d698",
-      "notes": "- LateJoin closes admission when the truck starts so last-second arrivals don't hold up results.\n- Improved kick and ban handling during map transitions, with disconnect feedback on the loading HUD.\n- Stabilized No-Clip teleports and added a way for flying staff to reach stranded players and heads.",
+      "archive": "packages/MintybsAdminMenu-0.4.110.zip",
+      "sha256": "1a9e6527cae2d85eaaaaac266e1dfd564dd0362316dce222c481d1da52a2d27d",
+      "notes": "- Copy Skin: aim at a player within 8 m and press K. Rebind under Hotkeys. Saved outfits are never overwritten.\n- Choose a player from the Upgrades dropdown. Individual Bring Here supports open air.\n- Clear Enemies frees MF+ spawn slots while preserving map respawns.\n- Added automatic inventory repair for late arrivals and Resync Inventory under Players. Update the host for these gameplay fixes.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.110",
+          "sha256": "0341fdabd337c2d6b1c041e455f0c57416c4dd17fc230331717717d5ded19d5e"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
