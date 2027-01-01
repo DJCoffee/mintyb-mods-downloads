@@ -56,6 +56,63 @@
       "iconSha256": "18346436a70c3032abc8a80ce73fb2326a69d0c7fe1c5cf6bbe74afdf15bebd6"
     },
     {
+      "id": "mintyb-twerk",
+      "name": "Mintyb Twerk",
+      "description": "Add a looping Twerk dance to the SomeEmotesREPO wheel.",
+      "side": "client",
+      "pluginNames": [
+        "MintybTwerk.dll"
+      ],
+      "setup": "Install SomeEmotesREPO 2.0.1 first if your version of Mintyb Mods does not install it automatically. In a multiplayer lobby, hold F by default, scroll to the last page, and select Twerk. Press F11 or move to stop any dance. Friends need the mod to see it.",
+      "packageName": "Mintyb_Twerk",
+      "version": "0.1.5",
+      "dependencies": [
+        "ImGogole-SomeEmotesREPO-2.0.1"
+      ],
+      "archive": "packages/Mintyb_Twerk-0.1.5.zip",
+      "sha256": "3b68ae26508a3bc46ed58efdd8150032c83f6e118e8f6219801d190e4b0d514b",
+      "notes": "- Changed the default emote stop shortcut to F11. Custom stop shortcuts carry over.",
+      "manualDlls": [
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.5",
+          "sha256": "e02d2d0ff94eb9fa4a0f1f80dd246788f07227fa1239a3dda237152cb2841c0a"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.0",
+          "sha256": "0f3ca8bc2ffabfb97d73f6af7b0fab7a04ac8e0a6fb03c7dc4ecd1d5e6c94edd"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.1",
+          "sha256": "f6719c7e5e838915b78c6b8aae7e19e1fb54176edc38fc4c4e3bfc2f5b862bc1"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.2",
+          "sha256": "b856ac33766e5f30dd192436902f2c45912ee70ac3753def7cc309efea9e1ba8"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.3",
+          "sha256": "3ca8bc5249e7a14453a7f1334f4ddafff0261f1bb0af75c847a0783f9b2207fb"
+        },
+        {
+          "file": "MintybTwerk.dll",
+          "packageName": "Mintyb_Twerk",
+          "version": "0.1.4",
+          "sha256": "2ed814915c64c3447424ebc2fd9288bf494271ff464b7b1c32a511afd3ed6aa5"
+        }
+      ],
+      "iconSha256": "dd689375e59e7661900dcf228aa6e587247fc88389a788bb63ead553cf070cb6"
+    },
+    {
       "id": "mintyb-shop-truck-notice",
       "name": "Mintyb Shop Truck Notice",
       "description": "See who started the truck at the shop. The popup stays visible for 15 seconds by default and works for hosts and guests.",
