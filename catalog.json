@@ -186,14 +186,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.110",
+      "version": "0.4.111",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.110.zip",
-      "sha256": "1a9e6527cae2d85eaaaaac266e1dfd564dd0362316dce222c481d1da52a2d27d",
-      "notes": "- Copy Skin: aim at a player within 8 m and press K. Rebind under Hotkeys. Saved outfits are never overwritten.\n- Choose a player from the Upgrades dropdown. Individual Bring Here supports open air.\n- Clear Enemies frees MF+ spawn slots while preserving map respawns.\n- Added automatic inventory repair for late arrivals and Resync Inventory under Players. Update the host for these gameplay fixes.",
+      "archive": "packages/MintybsAdminMenu-0.4.111.zip",
+      "sha256": "7daeb8765804e051eae41186ec971eeed5eca02e8e6f695303d81fcb47e53a6b",
+      "notes": "- New main menu compatibility notice explains LateJoinPlus and Enhanced_Repo_PLUS, and shows whether LateJoinPlus is active.\n- Appears once per launch. Select Exit to dismiss it early or wait 15 seconds.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.111",
+          "sha256": "b15664f2b3df8afd75235625d81476424d865485da912d1b7bb77d6cdcd3c0d4"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
