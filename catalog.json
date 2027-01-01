@@ -129,14 +129,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.106",
+      "version": "0.4.107",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.106.zip",
-      "sha256": "65d35b040e75a9657bc6ffa8baf1ca34ac793a496377c94b1c91779362c83d99",
-      "notes": "- Improved mouse capture after closing MF+.\n- LateJoin now defaults to on for public and private Steam hosts. Opt out under Insert > Lobby > Disable LateJoin. Disable other late-join mods before hosting with MF+.\n- Create Server remembers your last public lobby name across restarts.",
+      "archive": "packages/MintybsAdminMenu-0.4.107.zip",
+      "sha256": "4a929b23d281637ca27f9fc826937259a79f636420ef748a8356fe708762d698",
+      "notes": "- LateJoin closes admission when the truck starts so last-second arrivals don't hold up results.\n- Improved kick and ban handling during map transitions, with disconnect feedback on the loading HUD.\n- Stabilized No-Clip teleports and added a way for flying staff to reach stranded players and heads.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.107",
+          "sha256": "4e242ff19359dc3d7b03a93bd12d6a6d55190377979bde5ee0ca6aee2a9df9f1"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
