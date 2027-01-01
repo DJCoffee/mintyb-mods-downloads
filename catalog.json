@@ -186,14 +186,20 @@
       ],
       "setup": "Insert or Page Up opens the menu. Hosts grant admin access in Players. Only the host and Mintyb admins can set powers; admins can enable Anti-Tumble for themselves. The other powers require an updated recipient who enables Allow staff powers. Public builds do not include Spectate or Free Cam. Install only one edition per profile.",
       "packageName": "MintybsAdminMenu",
-      "version": "0.4.111",
+      "version": "0.4.112",
       "dependencies": [
         "BepInEx-BepInExPack-5.4.2305"
       ],
-      "archive": "packages/MintybsAdminMenu-0.4.111.zip",
-      "sha256": "7daeb8765804e051eae41186ec971eeed5eca02e8e6f695303d81fcb47e53a6b",
-      "notes": "- New main menu compatibility notice explains LateJoinPlus and Enhanced_Repo_PLUS, and shows whether LateJoinPlus is active.\n- Appears once per launch. Select Exit to dismiss it early or wait 15 seconds.",
+      "archive": "packages/MintybsAdminMenu-0.4.112.zip",
+      "sha256": "e356bbc7a1f1024cda2053eb84a0bd59be8d7137696126c8a23bb260add5d469",
+      "notes": "- Start a public lobby name with 21+ or [21+] to display a mint [21+] next to the blue [MF+ LateJoin] tag in the server list. Players without MF+ see plain text.",
       "manualDlls": [
+        {
+          "file": "MintybAdminMenu.Public.dll",
+          "packageName": "MintybsAdminMenu",
+          "version": "0.4.112",
+          "sha256": "acc69d3afc2313ee77615f218feb449df0682f014ee709b581285c8155507a30"
+        },
         {
           "file": "MintybAdminMenu.Public.dll",
           "packageName": "MintybsAdminMenu",
